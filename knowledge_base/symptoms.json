@@ -1,0 +1,18 @@
+[
+  {"id": "G01", "text": "PC tidak menyala sama sekali (tidak ada lampu, tidak ada kipas berputar)"},
+  {"id": "G02", "text": "Kipas berputar sebentar lalu PC langsung mati"},
+  {"id": "G03", "text": "Lampu power menyala dan kipas berputar, tetapi layar blank"},
+  {"id": "G04", "text": "Terdengar bunyi beep berulang saat PC dinyalakan"},
+  {"id": "G05", "text": "Tidak ada bunyi beep sama sekali saat PC dinyalakan"},
+  {"id": "G06", "text": "PC sering restart atau mati sendiri saat digunakan"},
+  {"id": "G07", "text": "PC berjalan sangat lambat (lemot)"},
+  {"id": "G08", "text": "Muncul layar biru (Blue Screen / BSOD)"},
+  {"id": "G09", "text": "Terdengar bunyi klik atau gerinda dari harddisk"},
+  {"id": "G10", "text": "Muncul pesan 'No bootable device' atau 'Operating system not found'"},
+  {"id": "G11", "text": "Kipas sangat berisik dan casing/prosesor terasa sangat panas"},
+  {"id": "G12", "text": "Muncul garis, bintik, atau warna aneh (artefak) pada layar"},
+  {"id": "G13", "text": "Tercium bau gosong dari dalam casing"},
+  {"id": "G14", "text": "Membuka atau menyalin file sangat lama dan sering freeze"},
+  {"id": "G15", "text": "Kapasitas penyimpanan (drive C) hampir penuh"},
+  {"id": "G16", "text": "Monitor menampilkan pesan 'No Signal'"}
+]

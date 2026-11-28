@@ -1,0 +1,22 @@
+[
+  {"id": "T01", "description": "PC mati total disertai bau gosong",
+   "input": {"G01": 0.8, "G13": 1.0}, "expected_top": "K01", "expected_cf": 0.80},
+  {"id": "T02", "description": "Bunyi beep berulang saat menyala",
+   "input": {"G04": 1.0}, "expected_top": "K02", "expected_cf": 0.72},
+  {"id": "T03", "description": "Bunyi klik harddisk + pesan No bootable device",
+   "input": {"G09": 1.0, "G10": 0.8}, "expected_top": "K03", "expected_cf": 0.98},
+  {"id": "T04", "description": "PC restart sendiri dan sangat panas",
+   "input": {"G06": 0.8, "G11": 1.0}, "expected_top": "K04", "expected_cf": 0.45},
+  {"id": "T05", "description": "Artefak layar disertai BSOD",
+   "input": {"G12": 1.0, "G08": 0.8}, "expected_top": "K05", "expected_cf": 0.94},
+  {"id": "T06", "description": "Layar blank dan monitor No Signal",
+   "input": {"G03": 1.0, "G16": 1.0}, "expected_top": "K08", "expected_cf": 0.70},
+  {"id": "T07", "description": "PC lemot dan drive C hampir penuh",
+   "input": {"G07": 0.8, "G15": 1.0}, "expected_top": "K09", "expected_cf": 0.64},
+  {"id": "T08", "description": "Layar blank tanpa bunyi beep",
+   "input": {"G03": 0.8, "G05": 1.0}, "expected_top": "K02", "expected_cf": 0.32},
+  {"id": "T09", "description": "Tidak ada gejala yang dipilih",
+   "input": {}, "expected_top": null},
+  {"id": "T10", "description": "Kode gejala tidak dikenal (G99)",
+   "input": {"G99": 1.0}, "expect_error": true}
+]

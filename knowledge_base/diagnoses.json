@@ -1,0 +1,92 @@
+[
+  {
+    "id": "K01",
+    "name": "Power Supply (PSU) bermasalah",
+    "description": "Catu daya tidak mampu memberi tegangan stabil ke komponen.",
+    "solutions": [
+      "Cek kabel power, stop kontak, dan saklar belakang PSU.",
+      "Coba PSU lain yang diketahui normal (PSU tester atau uji ganti).",
+      "Ganti PSU jika terbukti rusak atau berbau gosong."
+    ]
+  },
+  {
+    "id": "K02",
+    "name": "RAM bermasalah",
+    "description": "Modul memori longgar, kotor, atau rusak sehingga PC gagal POST atau crash.",
+    "solutions": [
+      "Cabut dan pasang ulang RAM, bersihkan kontak emasnya.",
+      "Uji satu per satu modul RAM dan slot yang berbeda.",
+      "Jalankan MemTest86 untuk memastikan; ganti modul yang rusak."
+    ]
+  },
+  {
+    "id": "K03",
+    "name": "Harddisk / SSD bermasalah",
+    "description": "Media penyimpanan rusak atau memiliki bad sector sehingga boot dan akses file gagal.",
+    "solutions": [
+      "Backup data segera jika masih bisa diakses.",
+      "Cek kabel SATA/power dan status SMART (CrystalDiskInfo).",
+      "Ganti harddisk/SSD jika bad sector atau bunyi klik berlanjut."
+    ]
+  },
+  {
+    "id": "K04",
+    "name": "Overheating (pendinginan tidak optimal)",
+    "description": "Suhu komponen terlalu tinggi sehingga sistem lambat atau mati otomatis.",
+    "solutions": [
+      "Bersihkan debu pada heatsink, kipas, dan filter casing.",
+      "Ganti thermal paste prosesor.",
+      "Pastikan kipas berfungsi dan aliran udara casing baik."
+    ]
+  },
+  {
+    "id": "K05",
+    "name": "VGA / GPU bermasalah",
+    "description": "Kartu grafis atau drivernya bermasalah sehingga tampilan rusak.",
+    "solutions": [
+      "Pasang ulang kartu grafis dan kabel power tambahannya.",
+      "Update atau instal ulang driver VGA.",
+      "Uji dengan VGA lain; ganti jika artefak tetap muncul."
+    ]
+  },
+  {
+    "id": "K06",
+    "name": "Motherboard bermasalah",
+    "description": "Papan induk mengalami kerusakan sehingga PC gagal melewati POST.",
+    "solutions": [
+      "Periksa kapasitor menggembung atau bekas terbakar.",
+      "Reset BIOS (lepas baterai CMOS beberapa menit).",
+      "Bawa ke teknisi; kerusakan motherboard umumnya perlu perbaikan khusus."
+    ]
+  },
+  {
+    "id": "K07",
+    "name": "Sistem operasi korup / terinfeksi malware",
+    "description": "File sistem rusak atau ada malware sehingga PC lambat dan crash.",
+    "solutions": [
+      "Scan malware dengan antivirus terbaru.",
+      "Jalankan 'sfc /scannow' dan 'chkdsk' pada Windows.",
+      "Backup data lalu instal ulang sistem operasi jika perlu."
+    ]
+  },
+  {
+    "id": "K08",
+    "name": "Kabel video / monitor bermasalah",
+    "description": "Sinyal video tidak sampai ke monitor meskipun PC menyala.",
+    "solutions": [
+      "Cek dan pasang ulang kabel HDMI/VGA/DisplayPort di kedua ujung.",
+      "Pilih input sumber yang benar di monitor.",
+      "Coba kabel atau monitor lain untuk memastikan."
+    ]
+  },
+  {
+    "id": "K09",
+    "name": "Kapasitas penyimpanan hampir penuh",
+    "description": "Drive sistem penuh sehingga PC melambat.",
+    "solutions": [
+      "Hapus file sementara dan program yang tidak dipakai (Disk Cleanup).",
+      "Pindahkan file besar ke drive lain atau penyimpanan eksternal.",
+      "Pertimbangkan upgrade kapasitas storage."
+    ]
+  }
+]

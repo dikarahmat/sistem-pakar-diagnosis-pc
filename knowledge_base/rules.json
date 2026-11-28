@@ -1,0 +1,35 @@
+{
+  "intermediate_facts": [
+    {"id": "I01", "text": "Daya listrik tidak sampai ke komponen utama"},
+    {"id": "I02", "text": "PC gagal melewati tahap POST (booting awal)"},
+    {"id": "I03", "text": "Terindikasi panas berlebih pada sistem"}
+  ],
+  "rules": [
+    {"id": "R01", "if": ["G01"],        "then": "I01", "cf": 0.90},
+    {"id": "R02", "if": ["G03", "G05"], "then": "I02", "cf": 0.80},
+    {"id": "R03", "if": ["G04"],        "then": "I02", "cf": 0.90},
+    {"id": "R04", "if": ["G11", "G06"], "then": "I03", "cf": 0.80},
+    {"id": "R05", "if": ["I01", "G13"], "then": "K01", "cf": 0.90},
+    {"id": "R06", "if": ["I01"],        "then": "K01", "cf": 0.60},
+    {"id": "R07", "if": ["G02"],        "then": "K01", "cf": 0.70},
+    {"id": "R08", "if": ["I02", "G04"], "then": "K02", "cf": 0.80},
+    {"id": "R09", "if": ["I02", "G05"], "then": "K06", "cf": 0.40},
+    {"id": "R10", "if": ["I02", "G03"], "then": "K02", "cf": 0.50},
+    {"id": "R11", "if": ["G08", "G06"], "then": "K02", "cf": 0.60},
+    {"id": "R12", "if": ["G09"],        "then": "K03", "cf": 0.80},
+    {"id": "R13", "if": ["G10"],        "then": "K03", "cf": 0.60},
+    {"id": "R14", "if": ["G10", "G09"], "then": "K03", "cf": 0.95},
+    {"id": "R15", "if": ["G14", "G07"], "then": "K03", "cf": 0.50},
+    {"id": "R16", "if": ["I03"],        "then": "K04", "cf": 0.70},
+    {"id": "R17", "if": ["I03", "G13"], "then": "K04", "cf": 0.80},
+    {"id": "R18", "if": ["G12"],        "then": "K05", "cf": 0.80},
+    {"id": "R19", "if": ["G12", "G08"], "then": "K05", "cf": 0.85},
+    {"id": "R20", "if": ["G12", "I03"], "then": "K05", "cf": 0.60},
+    {"id": "R21", "if": ["G03", "G16"], "then": "K08", "cf": 0.70},
+    {"id": "R22", "if": ["G07", "G08"], "then": "K07", "cf": 0.50},
+    {"id": "R23", "if": ["G08"],        "then": "K07", "cf": 0.40},
+    {"id": "R24", "if": ["G15", "G07"], "then": "K09", "cf": 0.80},
+    {"id": "R25", "if": ["G07", "G11"], "then": "K04", "cf": 0.40},
+    {"id": "R26", "if": ["G10"],        "then": "K07", "cf": 0.40}
+  ]
+}
